@@ -6,7 +6,7 @@
 **ABER:** Discounts können so eingestellt werden, dass nur eine bestimmte Collection betreffen.
 
 
-*Das kann man sich zu nutzen machen:*
+*Das kann man sich zu nutzen machen:* 
 Es wurde eine automatisierte Collection "Rabattierbar" erstellt. In dieser Collection landen automatisch alle Produkte die nicht den Typ "nichtRabattierbar" haben (also fast alle).
 
 ---
