@@ -1,9 +1,11 @@
 *Die Ergebnisse dieses Artikels beziehen sich auf [diesen Artikel](https://shopthemedetector.com/blog/how-to-exclude-certain-products-from-discounts-on-shopify/)*
 
 
-** *Produkte lassen sich nicht von Discounts ausschließen.* **
+*Produkte lassen sich eigentlich nicht von Discounts ausschließen.* 
 
 **ABER:** Discounts können so eingestellt werden, dass nur eine bestimmte Collection betreffen.
+
+---
 
 Das kann man sich zu nutzen machen: Es wurde eine automatisierte Collection "Rabattierbar" erstellt. In dieser Collection landen automatisch alle Produkte die nicht den Typ "nichtRabattierbar" haben (also fast alle).
 
